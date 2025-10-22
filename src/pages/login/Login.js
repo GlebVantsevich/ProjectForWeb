@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import './Login.css';
 
 const accounts = [
-    { username: 'slava', password: '1111' },
+    { username: 'gleb', password: '1111' },
     { username: 'ilya', password: '1111' },
     { username: 'maxim', password: '1111' },
     { username: 'artur', password: '1111' }
